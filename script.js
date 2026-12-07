@@ -78,7 +78,7 @@ const toggle = document.querySelector('.nav-toggle');
 const nav = document.querySelector('.nav');
 toggle?.addEventListener('click', () => {
   nav?.classList.toggle('open');
-  toggle.setAttribute('aria-expanded', String(nav?.classList.contains('open'));
+  toggle.setAttribute('aria-expanded', String(nav?.classList.contains('open')));
 });
 
 if ('IntersectionObserver' in window) {
